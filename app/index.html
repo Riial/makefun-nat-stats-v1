@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Statistik Indonesia 2024</title>
+<meta name="description" content="NusaStat: portal statistik nasional Indonesia 2024 — penduduk, ekonomi, sosial, dan provinsi, dengan sumber yang tercantum.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-name">Nusa<em>Stat</em></span>
+      <span class="brand-tag">Statistik Indonesia 2024</span>
+    </a>
+    <button id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">☰ Menu</button>
+    <nav id="main-nav" aria-label="Navigasi utama">
+      <ul>
+        <li><a href="#/">Beranda</a></li>
+        <li><a href="#/ekonomi">Ekonomi</a></li>
+        <li><a href="#/penduduk">Penduduk</a></li>
+        <li><a href="#/sosial">Sosial</a></li>
+        <li><a href="#/provinsi">Provinsi</a></li>
+        <li><a href="#/tentang">Tentang</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer>
+  <div class="footer-inner">
+    <p>NusaStat — portal statistik nasional Indonesia, snapshot 2024. Angka berasal dari BPS, UN World Population Prospects 2024, World Bank WDI, dan Kemenkes SSGI 2024; sumber tercantum di setiap angka. NusaStat bukan situs BPS dan tidak berafiliasi dengan BPS.</p>
+    <p><a href="#/tentang">Daftar sumber lengkap</a></p>
+  </div>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
